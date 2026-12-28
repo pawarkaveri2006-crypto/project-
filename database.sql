@@ -1,0 +1,13 @@
+CREATE DATABASE IF NOT EXISTS eye_donation_db;
+USE eye_donation_db;
+
+CREATE TABLE IF NOT EXISTS donors (
+    donor_id INT AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(100) NOT NULL,
+    age TINYINT UNSIGNED NOT NULL,
+    gender VARCHAR(20) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    email VARCHAR(120) NOT NULL,
+    city VARCHAR(80) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
